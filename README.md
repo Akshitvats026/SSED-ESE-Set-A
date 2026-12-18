@@ -10,6 +10,7 @@
 | **GitHub Username** | `Akshitvats026` |
 | **Forked Repository** | https://github.com/Akshitvats026/SSED-ESE-Set-A |
 | **Upstream Repository** | https://github.com/atindeRR/SSED-ESE-Set-A |
+| **Pull Request Reference** | https://github.com/atindeRR/SSED-ESE-Set-A/pull/89 |
 | **Docker Hub Backend** | `akshitvats01/bookstore-backend:1.0.0` ([Docker Hub](https://hub.docker.com/r/akshitvats01/bookstore-backend)) |
 | **Docker Hub Frontend** | `akshitvats01/bookstore-frontend:1.0.0` ([Docker Hub](https://hub.docker.com/r/akshitvats01/bookstore-frontend)) |
 
@@ -144,14 +145,16 @@ curl http://localhost:30080/metrics
 | File | Description |
 |---|---|
 | [evidence/01-docker-images.png](evidence/01-docker-images.png) | Built & pushed `akshitvats01` Docker images |
-| [evidence/11-docker-desktop-images.png](evidence/11-docker-desktop-images.png) | Docker Desktop local images screenshot |
+| [evidence/docker-desktop-images.png](evidence/docker-desktop-images.png) | Docker Desktop local images screenshot |
 | [evidence/docker-hub-evidence.txt](evidence/docker-hub-evidence.txt) | Docker Hub Registry v2 tag & digest verification |
 | [evidence/02-k8s-deployment.png](evidence/02-k8s-deployment.png) | Running Pods, Services, Bound PVC, Ingress, HPA in `bookstore` & `monitoring` |
-| [evidence/03-bookstore-app.png](evidence/03-bookstore-app.png) | Live Campus Bookstore UI showing book catalogue & accepted demo order |
+| [evidence/frontend-order-confirmation.png](evidence/frontend-order-confirmation.png) | Live Campus Bookstore UI showing book catalogue & accepted demo order |
+| [evidence/api-successful-order.png](evidence/api-successful-order.png) | Verified `GET /api/books` (`200 OK`) & `POST /api/orders` (`201 Created`) responses |
 | [evidence/04-prometheus-target.png](evidence/04-prometheus-target.png) | Prometheus Target health showing `bookstore-backend` (`UP`) |
 | [evidence/05-promql-query1-rate.png](evidence/05-promql-query1-rate.png) | PromQL Query 1: HTTP request rate |
 | [evidence/06-promql-query2-status-codes.png](evidence/06-promql-query2-status-codes.png) | PromQL Query 2: HTTP requests grouped by status code |
 | [evidence/07-promql-query3-cpu.png](evidence/07-promql-query3-cpu.png) | PromQL Query 3: Container CPU usage in `bookstore` namespace |
 | [evidence/08-grafana-dashboard.png](evidence/08-grafana-dashboard.png) | Grafana **Online Bookstore Monitoring** dashboard with all 4 live panels |
 | [evidence/09-grafana-alert-rule.png](evidence/09-grafana-alert-rule.png) | Grafana Alert Rule **Firing** during controlled HTTP 5xx error test |
+| [evidence/github-pull-request.png](evidence/github-pull-request.png) | GitHub Pull Request reference screenshot |
 | [evidence/SSED-ESE-Set-A-Submission-2400291520026.pdf](evidence/SSED-ESE-Set-A-Submission-2400291520026.pdf) | Complete compiled PDF evidence & submission report |
