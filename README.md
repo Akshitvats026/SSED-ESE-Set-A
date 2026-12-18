@@ -144,6 +144,8 @@ curl http://localhost:30080/metrics
 | File | Description |
 |---|---|
 | [evidence/01-docker-images.png](evidence/01-docker-images.png) | Built & pushed `akshitvats01` Docker images |
+| [evidence/11-docker-desktop-images.png](evidence/11-docker-desktop-images.png) | Docker Desktop local images screenshot |
+| [evidence/docker-hub-evidence.txt](evidence/docker-hub-evidence.txt) | Docker Hub Registry v2 tag & digest verification |
 | [evidence/02-k8s-deployment.png](evidence/02-k8s-deployment.png) | Running Pods, Services, Bound PVC, Ingress, HPA in `bookstore` & `monitoring` |
 | [evidence/03-bookstore-app.png](evidence/03-bookstore-app.png) | Live Campus Bookstore UI showing book catalogue & accepted demo order |
 | [evidence/04-prometheus-target.png](evidence/04-prometheus-target.png) | Prometheus Target health showing `bookstore-backend` (`UP`) |
